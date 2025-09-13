@@ -1,5 +1,5 @@
 //Integer class implementation section
-//Programmer: Maria Psomas :)
+//Programmer: Badtothebunny
 #include "Integer.h"
 
 Integer::Integer() //Default constructor
@@ -34,3 +34,4 @@ Integer Integer::operator/(const Integer &div) //Divisions
 {
 	return Integer(value / div.value);
 }
+
