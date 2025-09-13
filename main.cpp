@@ -1,5 +1,5 @@
 //This program utilizes an integer class for simulating a calculator.
-//Programmer: Maria Psomas :)
+//Programmer: Badtothebunny
 #include <iostream>
 #include <cstdlib> //For RNG
 #include <ctime>
@@ -49,3 +49,4 @@ int main(int argc, char** argv) {
 		}
 	}
 }
+
